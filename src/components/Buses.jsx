@@ -11,22 +11,77 @@ import { FaTv } from "react-icons/fa";
 import { GiCharging } from "react-icons/gi";
 import { FiUsers } from "react-icons/fi";
 import { FaRupeeSign } from "react-icons/fa6";
+import { FaShieldAlt } from "react-icons/fa";
+import { FaHandHoldingHeart } from "react-icons/fa";
+import { FaClock } from "react-icons/fa";
+import { RiScrollToBottomLine } from "react-icons/ri";
 
 export default function Buses() {
   return (
-    <div className="min-h-screen bg-[#f0ffff] ">
+    <div className="min-h-screen bg-[#f0ffff] pt-20 px-4 md:px-12">
       <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <header className="mb-8 text-center">
           <div className="flex items-center justify-center gap-3 mb-4">
-            <h1 className="text-4xl md:text-5xl font-bold  bg-gradient-to-r from-[#008080] to-pink-600 bg-clip-text text-transparent">Find Your Perfect Ride</h1>
+            <h1 className="text-4xl md:text-5xl font-bold  bg-gradient-to-r from-[#008080] to-pink-600 bg-clip-text text-transparent">Find Your Perfect Bus</h1>
           </div>
-          <p className="text-gray-600 text-lg px-10 ">Discover a selection of well-maintained buses designed to meet your travel needs with comfort and reliability.
+          <p className="text-gray-600 text-sm md:text-lg ">Discover a selection of well-maintained buses designed to meet your travel needs with comfort and reliability.
             Review detailed trip information, pricing, and schedules to make an informed choice for your journey.</p>
         </header>
 
+        {/* one of row */}
+           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 justify-between text-center pb-10">
+              <div>
+                <div className="text-3xl md:text-4xl font-bold text-[#008080] mb-1">50K+</div>
+                <div className="text-gray-600 text-sm">Happy Customers</div>
+              </div>
+              <div>
+                <div className="text-3xl md:text-4xl font-bold text-[#008080] mb-1">500+</div>
+                <div className="text-gray-600 text-sm">Daily Routes</div>
+              </div>
+              <div>
+                <div className="text-3xl md:text-4xl font-bold text-[#008080] mb-1">4.9★</div>
+                <div className="text-gray-600 text-sm">Customer Rating</div>
+              </div>
+              <div>
+                <div className="text-3xl md:text-4xl font-bold text-[#008080] mb-1">99.5%</div>
+                <div className="text-gray-600 text-sm">On-Time Arrival</div>
+              </div>
+            </div>
+
+         {/* Feature Highlights */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+            <div className="text-center group shadow shadow-[#008080] rounded-xl py-6 px-4 hover:scale-105 transition-all duration-300 cursor-pointer">
+              <div className="w-16 h-16 bg-[#008080] backdrop-blur-sm rounded-2xl flex items-center justify-center mx-auto mb-4  transition-all duration-300">
+                <FaShieldAlt className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-black mb-2">100% Safe</h3>
+              <p className="text-gray-700">Verified drivers and real-time tracking for your peace of mind</p>
+            </div>
+
+            <div className="text-center group shadow shadow-[#008080] rounded-xl py-6 px-4 hover:scale-105 transition-all duration-300 cursor-pointer">
+              <div className="w-16 h-16 bg-[#008080]  rounded-2xl flex items-center justify-center mx-auto mb-4  transition-all duration-300">
+                <FaHandHoldingHeart className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-black mb-2">Premium Comfort</h3>
+              <p className="text-gray-700">Luxurious seating, AC, and premium amenities for ultimate comfort</p>
+            </div>
+
+            <div className="text-center group shadow shadow-[#008080] rounded-xl py-6 px-4 hover:scale-105 transition-all duration-300 cursor-pointer">
+              <div className="w-16 h-16 bg-[#008080] backdrop-blur-sm rounded-2xl flex items-center justify-center mx-auto mb-4  transition-all duration-300">
+                <FaClock className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-black mb-2">Always On Time</h3>
+              <p className="text-gray-700">Punctual departures and arrivals with live schedule updates</p>
+            </div>
+          </div>
+
+           {/* Scroll Indicator */}
+            <div className="flex justify-center text-3xl text-[#008080] rounded-full mt-2 animate-bounce"><RiScrollToBottomLine /></div>
+          
+   
         {/* Search and Filter Section */}
-        <div className="bg-[#f0ffff] rounded-xl shadow-md p-6 mb-8">
+        <div className="bg-[#f0ffff] rounded-xl shadow-md shadow-gray-300 p-6 mb-8 pt-12">
           <div className="flex flex-col lg:flex-row gap-4">
             {/* Search Bar */}
             <div className="flex-1">
@@ -90,7 +145,7 @@ export default function Buses() {
         </div>
 
         {/* Bus Listings */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-6">   
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 py-8">   
             {/* 1st bus */}
             <div className="bg-[#e0ffff] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 ">
               <div className="relative">
